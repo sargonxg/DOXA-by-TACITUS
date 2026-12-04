@@ -127,7 +127,7 @@ def readiness(data_dir, *, environ=None, include_models=True):
     source_ui = Path(__file__).resolve().parent.parent / "frontend/dist/index.html"
     ui = static.is_file() or source_ui.is_file()
     add("browser_ui", "ok" if ui else "error", "A compiled browser interface is available." if ui else "The compiled browser interface is missing.",
-        None if ui else "Install the published self-contained wheel, or build frontend once in a source checkout.")
+        None if ui else "Install the published self-contained wheel, or from a source checkout run: npm --prefix frontend ci && npm --prefix frontend run build.")
     ui_manifest = (static if static.is_file() else source_ui).with_name("doxa-build.json")
     ui_version = None
     try:

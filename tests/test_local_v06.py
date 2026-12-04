@@ -127,6 +127,23 @@ def test_missing_ocr_and_pdf_dependencies_are_specific_not_success(tmp_path, mon
     assert "TXT/Markdown" in checks["pdf_extraction"]["action"]
 
 
+def test_missing_browser_ui_names_exact_frontend_build_commands(tmp_path, monkeypatch):
+    original = Path.is_file
+
+    def missing_ui(self):
+        text = str(self)
+        if text.endswith("index.html") and ("doxa/static" in text or "frontend/dist" in text):
+            return False
+        return original(self)
+
+    monkeypatch.setattr(Path, "is_file", missing_ui)
+    report = readiness(tmp_path, include_models=False)
+    check = next(row for row in report["checks"] if row["id"] == "browser_ui")
+    assert check["status"] == "error"
+    assert "npm --prefix frontend ci" in check["action"]
+    assert "npm --prefix frontend run build" in check["action"]
+
+
 def test_operator_overrides_cannot_masquerade_as_default_low_memory_profile(tmp_path):
     report = readiness(tmp_path, environ={"DOXA_LOCAL_PROFILE": "low-memory", "DOXA_PARSER_SLOTS": "3"}, include_models=False)
     check = next(row for row in report["checks"] if row["id"] == "execution_profile")
