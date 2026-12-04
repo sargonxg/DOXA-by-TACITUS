@@ -8,6 +8,16 @@
 
 [![DOXA verification](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml)
 
+### Quickstart (3 commands)
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install https://github.com/sargonxg/DOXA-by-TACITUS/releases/download/v0.9.2/doxa_by_tacitus-0.9.2-py3-none-any.whl && doxa --data-dir ./doxa-data
+```
+
+Open **http://127.0.0.1:8000** and select **Open worked example**.
+
 The reader owl identifies DOXA across the local workbench, [TACITUS website](https://tacitus.me/) and [GitHub organization](https://github.com/TACITUS-me). [Character use and accessibility](docs/product-character.md)
 
 <img src="docs/images/doxa-research-desk.webp" alt="An 8-bit research desk with a document and speech transcript, a criterion chart, and two paired passages" width="850">
@@ -75,7 +85,7 @@ Download the **Python wheel** from the release and put it in your current direct
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install ./doxa_by_tacitus-0.9.2-py3-none-any.whl
+python -m pip install ./doxa_by_tacitus-0.9.2-py3-none-any.whl  # or use the release URL directly
 doxa --data-dir ./doxa-data
 ```
 
