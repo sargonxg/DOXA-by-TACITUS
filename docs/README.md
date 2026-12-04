@@ -22,7 +22,7 @@ DOXA is an open-source workbench for political framing and bias analysis. Run it
 
 | Task | Documentation |
 | --- | --- |
-| Start with the current release | [Quickstart](../README.md#start-locally) · [0.7 delivery plan](release-plan-v07.md) · [Workbench reference](workbench-reference.md) |
+| Start with the current release | [Quickstart](../README.md#start-locally) · [Verified local tour](TOUR.md) · [0.7 delivery plan](release-plan-v07.md) · [Workbench reference](workbench-reference.md) |
 | Use the lightweight local profile | [v0.6 refinements](refinement-v06.md) · [8 GB local profile and doctor](local-v06.md) · [v0.6 verification](verification-v06.md) |
 | Inspect extraction and context | [Permissive PDF defaults, immutable versions and structural context](extraction-v06.md) |
 | Recover long work | [Persistent import/indexing/guided report activities](activity-jobs-v06.md) |

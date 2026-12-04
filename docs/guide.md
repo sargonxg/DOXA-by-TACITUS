@@ -9,7 +9,7 @@ reader can inspect, rather than a score assigned to a person.
 
 ## Level 1 — Bring your sources together
 
-Start DOXA at **http://localhost:8000** and open **Import**. Choose the institutional
+Start DOXA at **http://127.0.0.1:8000** and open **Import**. Choose the institutional
 case studies to load twenty real public documents and a historical Gemma result
 snapshot without new inference requests. Its observations are labeled legacy
 under methodology v3; contextual source rates require a new contextual run.

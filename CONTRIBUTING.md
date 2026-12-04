@@ -4,7 +4,7 @@ Start with the [documentation map](docs/README.md), [architecture](docs/architec
 
 ## Develop and check
 
-Install Python 3.11+ with `python -m pip install -e '.[dev]'`, then build the UI with `npm --prefix frontend ci` and `npm --prefix frontend run build`. Start the API with `doxa --data-dir data/development` and open localhost:8000.
+Install Python 3.11+ with `python -m pip install -e '.[dev]'`, then build the UI with `npm --prefix frontend ci` and `npm --prefix frontend run build`. Start the API with `doxa --data-dir data/development` and open http://127.0.0.1:8000. See the [verified local tour](docs/TOUR.md) for the checked command sequence.
 
 Run the checks appropriate to your change. The [verification guide](docs/verification-v04.md) gives exact commands and explains which tests are mocked, use actual API/report workers, or replay all recorded sources. Normal tests make no paid inference requests and do not download weights. Full replay uses bounded temporary storage and requires an explicit manifest hash.
 

@@ -15,7 +15,7 @@ cp .env.example .env
 docker compose up --build -d
 ```
 
-Open <http://localhost:8000>. Use **Try five practice sources** for explicitly fictional intake/reporting practice, or explore the recorded twenty-source public example without fresh inference. Inspect the question, source context and processing destination before starting a new analysis. Run `docker compose exec app doxa doctor --json --data-dir /data` for content-free configuration diagnostics. The app binds to localhost by default. The named `doxa-data` volume persists your documents and work; `docker compose down` preserves it. Back up this volume before upgrades. `docker compose down -v` deletes it.
+Open <http://127.0.0.1:8000>. Use **Try five practice sources** for explicitly fictional intake/reporting practice, or explore the recorded twenty-source public example without fresh inference. Inspect the question, source context and processing destination before starting a new analysis. Run `docker compose exec app doxa doctor --json --data-dir /data` for content-free configuration diagnostics. The app binds to `127.0.0.1` by default. The named `doxa-data` volume persists your documents and work; `docker compose down` preserves it. Back up this volume before upgrades. `docker compose down -v` deletes it.
 
 Behind a corporate TLS inspection proxy, supply your organization's CA bundle as a temporary BuildKit secret: `docker build --secret id=doxa_build_ca,src=/path/to/company-ca.pem -t doxa:local .`. The build uses it for npm/pip TLS verification without copying it into the image or disabling certificate checks.
 

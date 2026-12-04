@@ -160,7 +160,7 @@ From a clone of this repository, Docker provides the complete application:
 docker compose up --build
 ```
 
-Open **http://localhost:8000**. In **Import**, load a recorded collection or add your own files. Inspect saved results without an inference key. **Analyze** starts a new inquiry; remote inference requires explicit source-text transfer consent and a budget. The named Docker volume persists your workspace.
+Open **http://127.0.0.1:8000**. In **Import**, load a recorded collection or add your own files. Inspect saved results without an inference key. **Analyze** starts a new inquiry; remote inference requires explicit source-text transfer consent and a budget. The named Docker volume persists your workspace.
 
 The release also supplies a self-contained application wheel. Install the downloaded wheel and start it without Node or a source checkout:
 
