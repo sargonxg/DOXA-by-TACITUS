@@ -324,3 +324,19 @@ def test_indicator_readings_use_all_selected_outcomes_and_distinct_sources(store
     assert row["example"]["result"] == "uncertain"
     empty = service.create("p", WorkspaceQuery(run_id="none"))
     assert "indicator_readings" not in empty["metrics"]
+
+
+def test_local_sqlite_queries_never_rewrite_numbered_placeholders(store, monkeypatch):
+    seed_document(store, "selected")
+    seed_run(store)
+    seed_assessment(store, "a-selected", "selected", review="confirmed")
+    seen_sql = []
+    original = store.query
+
+    def capture(sql, params=()):
+        seen_sql.append(sql)
+        return original(sql, params)
+
+    monkeypatch.setattr(store, "query", capture)
+    Workspace(store).create("p", WorkspaceQuery(run_id="run", duplicate_policy="sources"))
+    assert all("?1" not in sql for sql in seen_sql)

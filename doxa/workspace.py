@@ -268,6 +268,8 @@ class Workspace:
             expr = "CASE WHEN SUBSTR(" + date + ",1,4) GLOB '[0-9][0-9][0-9][0-9]' AND SUBSTR(" + date + ",5,1)='-' AND CAST(SUBSTR(" + date + ",6,2) AS INTEGER) BETWEEN 1 AND 12 THEN SUBSTR(" + date + ",1,7) ELSE NULL END"
 
         def timeline_rows(sql, values):
+            if not getattr(self.store, "remote", ""):
+                return self.store.query(sql, values)
             # Ordered SQLite/D1 placeholders reuse repeated scope parameters,
             # including the same source scope inside exact-content deduplication.
             pieces = sql.split("?")
