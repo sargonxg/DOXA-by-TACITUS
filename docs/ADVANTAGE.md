@@ -39,3 +39,7 @@ presets come later, after the doctor reports a ready local profile.
 - Lexical or encoder screens do not establish a whole-document political ruling.
 - Hosted browser demos and the installed workbench are separate distributions;
   verify the path you actually opened.
+
+## Why large examples/ corpus artefacts stay tracked
+
+The `examples/` tree (~150+ MiB) holds recorded scorecards, workbooks and snapshot artefacts so an auditor can reopen a worked study without regenerating corpora. They are **fixture evidence**, not product datasets and not a claim that every study is production-ready. Do not delete them in portfolio hygiene passes.
