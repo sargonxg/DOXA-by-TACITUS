@@ -232,3 +232,29 @@ def test_readiness_api_and_starter_are_read_only_and_content_free(tmp_path):
         pack = client.get("/api/system/starter-pack").json()
         assert pack["model_requests"] == 0 and len(pack["files"]) == 5
     assert list(tmp_path.iterdir()) == before
+
+
+def test_demo_worked_example_script_is_offline_and_points_at_open_worked_example():
+    """Smoke the helper without starting a server or requiring a network model call."""
+    import os
+    import subprocess
+
+    root = Path(__file__).resolve().parents[1]
+    script = root / "scripts" / "demo_worked_example.sh"
+    assert script.is_file()
+    env = {**os.environ, "VIRTUAL_ENV": str(root / ".venv")}
+    # Prefer the repo venv when present so doctor can run; still no --laptop / inference.
+    result = subprocess.run(
+        ["bash", str(script)],
+        cwd=root,
+        env=env,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    combined = result.stdout + result.stderr
+    assert "Open worked example" in combined or "open worked example" in combined.lower()
+    assert "http://127.0.0.1:8000" in combined
+    assert "doxa doctor" in combined
+    assert "ok=true" in combined or result.returncode in {0, 1}
+    assert "ollama pull" not in combined.lower()

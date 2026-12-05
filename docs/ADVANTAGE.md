@@ -19,6 +19,12 @@ challenge the reading without trusting a black box.
 
 ## First inspectable path
 
+Offline helper (venv-aware doctor messaging + exact open commands; no model call):
+
+```sh
+bash scripts/demo_worked_example.sh
+```
+
 1. Start locally (wheel or editable install — see [TOUR.md](TOUR.md)).
 2. Run `doxa doctor --json --data-dir ./doxa-data` before analyzing your own files.
 3. Open **http://127.0.0.1:8000** and select **Open worked example**.

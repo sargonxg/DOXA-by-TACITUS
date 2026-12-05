@@ -4,6 +4,12 @@ Commands below were checked in this environment against the source checkout. Pre
 
 Inspectable framing/evidence advantage: [ADVANTAGE.md](ADVANTAGE.md). First UI action after start: **Open worked example**.
 
+Offline helper (prints doctor status and the exact open commands; no network model call):
+
+```sh
+bash scripts/demo_worked_example.sh
+```
+
 ## 1) Editable install
 
 ```sh
@@ -48,6 +54,7 @@ When a full pytest run is too heavy, run a focused subset such as `pytest -q tes
 ## Related guides
 
 - [Advantage: framing/evidence inspectability](ADVANTAGE.md)
+- [Demo: doctor + worked example commands](../scripts/demo_worked_example.sh)
 - [Start locally](../README.md#start-locally)
 - [Deployment and PDF dependencies](deployment.md)
 - [8 GB local profile and doctor](local-v06.md)
