@@ -2,6 +2,8 @@
 
 DOXA is an open-source workbench for political framing and bias analysis. Run it locally or deploy a private workspace. [TACITUS](https://tacitus.me/#doxa)
 
+First screen: [Open worked example](../README.md#quickstart-3-commands) · [Doctor + tour](TOUR.md) · [Advantage](ADVANTAGE.md)
+
 ## Read and inspect
 
 | Question | Guide and artifacts |

@@ -1890,7 +1890,7 @@ def create_app(data_dir: str | Path | None = None, *, start_workers: bool = True
         index = distribution / "index.html"
         if index.exists():
             return HTMLResponse(index.read_text())
-        return HTMLResponse("<h1>DOXA by TACITUS</h1><p>Build the interface with <code>cd frontend &amp;&amp; npm ci &amp;&amp; npm run build</code>.</p><p>The API is ready at <a href='/docs'>/docs</a>.</p>")
+        return HTMLResponse("<h1>DOXA by TACITUS</h1><p>Build the interface with <code>npm --prefix frontend ci &amp;&amp; npm --prefix frontend run build</code> (or install the published self-contained wheel).</p><p>Then re-check with <code>doxa doctor --json --data-dir ./doxa-data</code>. The API is ready at <a href='/docs'>/docs</a>.</p>")
 
     return app
 

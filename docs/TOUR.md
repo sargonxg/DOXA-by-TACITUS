@@ -2,6 +2,8 @@
 
 Commands below were checked in this environment against the source checkout. Prefer `127.0.0.1` over `localhost` so the browser matches the CLI default bind address.
 
+Inspectable framing/evidence advantage: [ADVANTAGE.md](ADVANTAGE.md). First UI action after start: **Open worked example**.
+
 ## 1) Editable install
 
 ```sh
@@ -45,6 +47,7 @@ When a full pytest run is too heavy, run a focused subset such as `pytest -q tes
 
 ## Related guides
 
+- [Advantage: framing/evidence inspectability](ADVANTAGE.md)
 - [Start locally](../README.md#start-locally)
 - [Deployment and PDF dependencies](deployment.md)
 - [8 GB local profile and doctor](local-v06.md)

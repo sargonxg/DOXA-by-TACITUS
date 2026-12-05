@@ -4,7 +4,7 @@
 
 **Compare political framing and evidence of prejudice in documents and speech transcripts.** Run DOXA on your laptop, then trace each result to a named criterion, an exact passage, and the sources behind the rate.
 
-[Install locally](#start-locally) · [See the worked scorecard](#worked-scorecard) · [Read the technical method](docs/bias-detection-method.md) · [Release downloads](https://github.com/sargonxg/DOXA-by-TACITUS/releases/latest)
+[Open worked example](#quickstart-3-commands) · [Doctor](#start-locally) · [Tour](docs/TOUR.md) · [Advantage](docs/ADVANTAGE.md) · [Technical method](docs/bias-detection-method.md) · [Release downloads](https://github.com/sargonxg/DOXA-by-TACITUS/releases/latest)
 
 [![DOXA verification](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml)
 
@@ -16,7 +16,7 @@ python3 -m venv .venv
 python -m pip install https://github.com/sargonxg/DOXA-by-TACITUS/releases/download/v0.9.2/doxa_by_tacitus-0.9.2-py3-none-any.whl && doxa --data-dir ./doxa-data
 ```
 
-Open **http://127.0.0.1:8000** and select **Open worked example**.
+Open **http://127.0.0.1:8000** and select **Open worked example**. Before importing your own sources, run `doxa doctor --json --data-dir ./doxa-data`. Full checked sequence: [docs/TOUR.md](docs/TOUR.md). Why this is inspectable: [docs/ADVANTAGE.md](docs/ADVANTAGE.md).
 
 The reader owl identifies DOXA across the local workbench, [TACITUS website](https://tacitus.me/) and [GitHub organization](https://github.com/TACITUS-me). [Character use and accessibility](docs/product-character.md)
 

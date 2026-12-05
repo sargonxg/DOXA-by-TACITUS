@@ -144,6 +144,18 @@ def test_missing_browser_ui_names_exact_frontend_build_commands(tmp_path, monkey
     assert "npm --prefix frontend run build" in check["action"]
 
 
+def test_missing_frontend_html_matches_doctor_build_commands():
+    import inspect
+
+    from doxa import api as api_module
+
+    source = inspect.getsource(api_module.create_app)
+    assert "npm --prefix frontend ci" in source
+    assert "npm --prefix frontend run build" in source
+    assert "doxa doctor" in source
+    assert "cd frontend" not in source
+
+
 def test_operator_overrides_cannot_masquerade_as_default_low_memory_profile(tmp_path):
     report = readiness(tmp_path, environ={"DOXA_LOCAL_PROFILE": "low-memory", "DOXA_PARSER_SLOTS": "3"}, include_models=False)
     check = next(row for row in report["checks"] if row["id"] == "execution_profile")
