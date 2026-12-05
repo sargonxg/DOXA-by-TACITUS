@@ -4,7 +4,7 @@
 
 **Compare political framing and evidence of prejudice in documents and speech transcripts.** Run DOXA on your laptop, then trace each result to a named criterion, an exact passage, and the sources behind the rate.
 
-[Open worked example](#quickstart-3-commands) · [Doctor](#start-locally) · [Tour](docs/TOUR.md) · [Advantage](docs/ADVANTAGE.md) · [Demo script](scripts/demo_worked_example.sh) · [Technical method](docs/bias-detection-method.md) · [Release downloads](https://github.com/sargonxg/DOXA-by-TACITUS/releases/latest)
+[Open worked example](#quickstart-3-commands) · [Doctor](#start-locally) · [Tour](docs/TOUR.md) · [Advantage](docs/ADVANTAGE.md) · [Golden path](docs/GOLDEN_PATH.md) · [Demo script](scripts/demo_worked_example.sh) · [Technical method](docs/bias-detection-method.md) · [Release downloads](https://github.com/sargonxg/DOXA-by-TACITUS/releases/latest)
 
 [![DOXA verification](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sargonxg/DOXA-by-TACITUS/actions/workflows/ci.yml)
 
