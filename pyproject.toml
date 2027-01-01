@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-cpu = ["transformers>=4.51,<6", "tokenizers>=0.21,<1", "safetensors>=0.5,<1", "numpy>=1.26,<3"]
-cpu-lite = ["onnxruntime>=1.20,<2", "tokenizers>=0.21,<1", "numpy>=1.26,<3"]
+cpu = ["transformers>=4.51,<6", "tokenizers>=0.21,<2", "safetensors>=0.5,<1", "numpy>=1.26,<3"]
+cpu-lite = ["onnxruntime>=1.20,<2", "tokenizers>=0.21,<2", "numpy>=1.26,<3"]
 legacy-pdf = ["pymupdf>=1.25,<2"]
 publication = ["pypdfium2>=4,<6"]
 ocr = ["docling>=2.0,<3"]
